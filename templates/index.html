@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03150c">
+  <title>INAYA GHOST DETECTOR</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="panel">
+    <div class="eyebrow">PARANORMAL ENTERTAINMENT SIMULATOR</div>
+    <h1>👻 INAYA GHOST DETECTOR</h1>
+    <p class="subtitle">A spooky, fictional scanning experience</p>
+
+    <section class="camera-wrap" aria-label="Camera preview">
+      <video id="camera" autoplay playsinline muted></video>
+      <div id="cameraPlaceholder">CAMERA PREVIEW</div>
+    </section>
+
+    <div class="radar" aria-label="Animated decorative radar">
+      <div class="radar-grid"></div>
+      <div class="sweep"></div>
+      <span>RADAR</span>
+    </div>
+
+    <h2 id="status" aria-live="polite">SYSTEM STANDBY</h2>
+    <p id="activity">Simulated activity: --%</p>
+
+    <div class="actions">
+      <button id="cameraBtn" type="button">ENABLE CAMERA</button>
+      <button id="scanBtn" type="button">START GHOST SCAN</button>
+      <button id="stopBtn" class="secondary" type="button" disabled>STOP CAMERA</button>
+    </div>
+
+    <p class="notice">
+      This website does not detect real ghosts or paranormal activity.
+      Scan results are randomly generated for entertainment. Camera access
+      is optional and the video is previewed locally in your browser.
+    </p>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>
